@@ -1,12 +1,29 @@
 # Hi, I'm Jean Roger Guiala 👋
 
-I'm a software developer in Canada focused on backend development, software design, and architecture.
+I'm a **Software Development Manager** based in Canada, where I help teams turn ambitious ideas into reliable software.
+
+I combine hands-on engineering experience with a leadership style built around clarity, trust, and continuous improvement. My favorite work is creating an environment where people can do their best work: mentoring developers, improving team practices, making sound architectural decisions, and delivering products customers value.
+
+## What I bring
+
+- **Technical leadership:** backend systems, software architecture, system design, and pragmatic technical strategy
+- **People leadership:** coaching, mentorship, feedback, growth planning, and stronger engineering culture
+- **Product delivery:** aligning engineering with business goals, managing complexity, and shipping useful software
+- **Builder mindset:** turning real problems into focused, maintainable SaaS products outside my day job
+
+## Beyond the day job
+
+I'm currently experimenting, building, and learning in public. My side projects focus on useful SaaS ideas, developer tools, and reusable software foundations—because the best way to stay sharp is to build, test, ship, and learn.
+
+I also enjoy sharing knowledge through writing and conversations about engineering leadership, system design, software architecture, and the habits that help teams and developers grow.
 
 ## What I'm working on
 
-- Building a [Node.js gRPC template](https://github.com/jrking365/poc-nodejs-scratch).
-- Writing about software engineering on [DEV Community](https://dev.to/jrking365).
-- Interested in conversations about **Node.js, Ruby, system design, and software architecture**.
+- Building SaaS products and developer-focused tools
+- Building a [Node.js gRPC template](https://github.com/jrking365/poc-nodejs-scratch)
+- Sharing practical lessons about software development and leadership on [DEV Community](https://dev.to/jrking365)
+- Mentoring engineers and helping teams improve how they deliver
+- Exploring **Node.js, Ruby, system design, software architecture, and AI-assisted development**
 
 ## Latest blog posts
 
@@ -31,7 +48,7 @@ See more articles on [DEV Community](https://dev.to/jrking365).
 
 [DEV Community](https://dev.to/jrking365) · [LinkedIn](https://linkedin.com/in/jean-roger-nigoumi) · [Twitter](https://twitter.com/guialjr) · [Email](mailto:mail@jrking-dev.com)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jrking365&show_icons=true&locale=en&count_private=true&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=jrking365&show_icons=true&locale=en&count_private=true&include_all_commits=true&theme=radical)
 
 <details>
 <summary>Profile maintenance</summary>
