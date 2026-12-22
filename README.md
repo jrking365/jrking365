@@ -1,17 +1,15 @@
-<h1 align="center">Hi 👋, I'm Jean Roger Guiala</h1>
-<h3 align="center">A passionate Software developer from Canada specialized in Backend and Software design and architecture</h3>
+# Hi, I'm Jean Roger Guiala 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jrking365&label=Profile%20views&color=0e75b6&style=flat" alt="jrking365" /> </p>
+I'm a software developer in Canada focused on backend development, software design, and architecture.
 
-- 🔭 I’m currently working on [NODEJS GRPC template](https://github.com/jrking365/poc-nodejs-scratch)
+## What I'm working on
 
-- 📝 I regularly write articles on [https://dev.to/jrking365](https://dev.to/jrking365)
+- Building a [Node.js gRPC template](https://github.com/jrking365/poc-nodejs-scratch).
+- Writing about software engineering on [DEV Community](https://dev.to/jrking365).
+- Interested in conversations about **Node.js, Ruby, system design, and software architecture**.
 
-- 💬 Ask me about **NodeJs, Ruby, System Design, Software architecture**
+## Latest blog posts
 
-- 📫 How to reach me **mail@jrking-dev.com**
-
-### Blogs posts
 <!-- BLOG-POST-LIST:START -->
 - [Change Management In Software Engineering](https://dev.to/jrking365/change-management-in-software-engineering-313c)
 - [DRY: Don&#39;t Repeat Yourself](https://dev.to/jrking365/dry-dont-repeat-yourself-531c)
@@ -19,16 +17,30 @@
 - [How do you discipline yourself? Idea and tools](https://dev.to/jrking365/how-do-you-discipline-yourself-idea-and-tools-48gm)
 <!-- BLOG-POST-LIST:END -->
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://dev.to/jrking365" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="jrking365" height="30" width="40" /></a>
-<a href="https://twitter.com/guialjr" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="guialjr" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/jean-roger-nigoumi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jean-roger-nigoumi" height="30" width="40" /></a>
-</p>
+See more articles on [DEV Community](https://dev.to/jrking365).
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://circleci.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/circleci/circleci-icon.svg" alt="circleci" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+## Languages and tools
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jrking365&show_icons=true&locale=en&layout=compact&count_private=true&theme=radical" alt="jrking365" /></p> -->
+- **Languages:** JavaScript, TypeScript, Ruby, Python, C#, PHP, Bash
+- **Backend and APIs:** Node.js, NestJS, Express, .NET, GraphQL
+- **Data and messaging:** PostgreSQL, MySQL, MongoDB, Redis, Kafka, RabbitMQ, Hadoop
+- **Infrastructure and delivery:** AWS, Docker, Kubernetes, Linux, Nginx, CircleCI, Jenkins, Git
+- **Other tools:** Arduino, Firebase, Gatsby, Jest, Mocha, Postman, Zapier
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jrking365&show_icons=true&locale=en&count_private=true&theme=radical" alt="jrking365" /></p>
+## Connect
+
+[DEV Community](https://dev.to/jrking365) · [LinkedIn](https://linkedin.com/in/jean-roger-nigoumi) · [Twitter](https://twitter.com/guialjr) · [Email](mailto:mail@jrking-dev.com)
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=jrking365&show_icons=true&locale=en&count_private=true&theme=radical)
+
+<details>
+<summary>Profile maintenance</summary>
+
+The blog list is updated hourly from the DEV Community RSS feed by the
+[blog workflow](.github/workflows/blog-post-workflow.yml). Run it manually from
+the Actions tab when needed. It commits only when the list changes; GitHub may
+disable scheduled workflows after 60 days of repository inactivity, in which
+case re-enable the workflow from the Actions tab. Dependabot checks for action
+updates weekly.
+
+</details>
